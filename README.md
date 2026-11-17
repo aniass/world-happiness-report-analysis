@@ -1,7 +1,7 @@
 # World Happiness Report Analysis
 
 ## General info
-The aim of the project was the data analysis of world happiness data with SQL and python. The results of analysis showed what determines about happy of given country. The project includes analysis of 'World Happiness Report' over 5 years (2015-2019) and it performed by SQL with python libraries (pandas, matplotlib and seaborn). 
+The social analysis of world happiness data (World Happiness Report) with SQL and python. Conducted data preparation, data exploration using SQL and python (pandas, matplotlib) for visualization. Based on received insights to help identify what determines happiness of given country.
 
 ### Dataset
 The dataset contains details of the 'World Happiness Report' reports from five years (2015-2019). It comes from Kaggle and can be find [here](https://www.kaggle.com/datasets/unsdsn/world-happiness).
