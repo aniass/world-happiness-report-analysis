@@ -27,7 +27,7 @@ The data insights concluded the following questions:
 
 **The project is created with:**
 - SQL: SQLite3.
-- Python: libraries (pandas, matplotlib, seaborn).
+- Python: pandas, matplotlib, seaborn.
 
 **Running the project:**
 
